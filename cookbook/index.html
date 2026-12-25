@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>WISH WELL Cook Book</title>
-<meta name="description" content="Lorraen Madre's WISH WELL Cook Book for the Universal Family Office. Meet Dice, an AI bot extension that helps you set up the digital organization of your home, family, and paperwork.">
-<meta property="og:title" content="WISH WELL Cook Book">
-<meta property="og:description" content="Meet Dice, an AI bot extension that helps you set up your Cook Book. Don't worry, we have soup too.">
+<title>WISH WELL Cookbook</title>
+<meta name="description" content="Lorraen Madre's WISH WELL Cookbook for the Universal Family Office. Dice, your helper bot, walks you through 11 step by step recipes for your home, your family and your paperwork. $33, one time.">
+<meta property="og:title" content="WISH WELL Cookbook">
+<meta property="og:description" content="Everyone can wish. Meet Dice, your helper bot, with 11 step by step recipes and the digital cookbook. $33, one time.">
 <meta property="og:image" content="https://cookbook.lorraenmadre.com/img/dice.png">
 <link rel="icon" href="img/wish-well-logo.png">
 <style>*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
@@ -68,6 +68,20 @@ section{display:grid;gap:14px;padding-block:36px;border-top:1px solid var(--line
 .cover .sub{font:400 1.05rem var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
 .cover .promise{max-width:52ch;font-size:1.05rem}
 .rule{width:64px;height:1px;background:var(--ink);margin-block:6px}
+
+/* the $33 box */
+.buy{background:#c9a227;color:#0a0a0a;font-weight:700}
+.quiet{font:600 .95rem var(--f-ui);color:var(--ink)}
+.offer{border:1.5px solid #c9a227;border-radius:16px;padding:24px 22px;display:grid;gap:16px}
+.offer-top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between}
+.price{font:400 2.2rem/1 var(--f-display)}
+.price small{font:600 .8rem var(--f-ui);letter-spacing:.06em;color:var(--soft);margin-left:6px}
+.gets{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.gets li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+.gets li::before{content:"";width:14px;height:8px;border:solid var(--ok);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg);margin-top:7px}
+.offer .cta{justify-self:start;margin:0}
+.fine{font-size:.9rem;color:var(--soft)}
+.door{border-left:3px solid var(--warn);background:var(--wash);padding:12px 16px;border-radius:0 10px 10px 0}
 
 /* foreword */
 .foreword p{max-width:62ch}
@@ -171,11 +185,13 @@ footer{border-top:1px solid var(--line);padding-top:24px;display:grid;gap:8px;fo
   <div class="cover-inner">
     <img class="logo" src="img/wish-well-logo.png" width="447" height="447" alt="WISH WELL">
     <p class="ufo">Universal Family Office</p>
-    <h1>Cook Book</h1>
+    <h1>Cookbook</h1>
     <img class="dice-cut" src="img/dice.png" width="380" height="212" alt="Dice, a hooded pet rat with a charcoal head and white body">
-    <p class="promise">Meet Dice, an AI bot extension that helps you set up your Cook Book: the digital organization of your home, your family, and your paperwork.</p>
+    <p class="signoff">Everyone can wish.</p>
+    <p class="promise">Meet Dice, your helper bot. Dice shows you where to click, one small step at a time, until your home, your family and your paperwork are in order.</p>
     <div class="postit"><p class="hand">Don't worry, we have soup too.</p></div>
-    <a class="cta" href="#kitchen">Cook</a>
+    <a class="cta buy" href="https://buy.stripe.com/3cI7sL0bfbXC5295zQ4sE07">Get the Cookbook · $33</a>
+    <a class="quiet" href="#recipe-1">Try recipe No. 1 free</a>
   </div>
 </header>
 
@@ -183,14 +199,30 @@ footer{border-top:1px solid var(--line);padding-top:24px;display:grid;gap:8px;fo
 
 
 
+<!-- THE COOKBOOK, $33 -->
+<section id="get" aria-labelledby="g">
+  <p class="door" id="door" role="status" hidden></p>
+  <p class="eyebrow">The Cookbook with Dice</p>
+  <h2 id="g">What you get</h2>
+  <div class="offer">
+    <div class="offer-top"><h3>The WISH WELL Cookbook</h3><p class="price">$33<small>one time</small></p></div>
+    <ul class="gets">
+      <li><span><b>Dice, your helper bot.</b> Practice each recipe on a pretend computer first, then do it on yours with Dice's list beside you. Opens in your browser, and you can download a copy.</span></li>
+      <li><span><b>All 11 recipes.</b> Claude, passwords, backups, family papers, a shared calendar and your wish list, plus a warm-up for beginners. The printable recipe cards come with them.</span></li>
+      <li><span><b>The digital cookbook.</b> The 65-page creative process planner as a PDF, to print or to write on with a tablet.</span></li>
+    </ul>
+    <a class="cta buy" href="https://buy.stripe.com/3cI7sL0bfbXC5295zQ4sE07">Get the Cookbook · $33</a>
+    <p class="fine">One payment, no subscription. Your kitchen opens right after you pay. The guides are for Mac and Windows computers. Some recipes use other companies' apps: most have a free version, and No. 3 needs a paid Claude plan.</p>
+  </div>
+  <p class="quiet">Already have yours? <a href="/kitchen">Open your kitchen</a></p>
+</section>
+
 <!-- KITCHEN -->
 <section id="kitchen" aria-labelledby="k">
   <p class="eyebrow">The Kitchen</p>
-  <h2 id="k">Tools for your Cook Book</h2>
+  <h2 id="k">Tools for your Cookbook</h2>
   <p>Everything the recipes call for, in one drawer. Each link goes to the maker's official download page.</p>
   <div class="kitchen-grid">
-    <div class="tool featured"><div class="tool-top"><span class="mono" aria-hidden="true">D</span><h3>Dice</h3></div><p class="tag">Your Cook Book helper</p><p>The WISH WELL AI bot extension. Dice reads the recipes with you and answers questions.</p><span class="soon">Coming soon</span></div>
-    <div class="tool featured"><div class="tool-top"><span class="mono" aria-hidden="true">P</span><h3>Printable Cook Book</h3></div><p class="tag">Digital download · $33</p><p>The whole WISH WELL Cook Book as a printable PDF for your kitchen binder.</p><span class="soon">Coming soon · $33</span></div>
     <div class="tool"><div class="tool-top"><span class="mono" aria-hidden="true">W</span><h3>WISH WELL GPT</h3></div><p class="tag">AI · ChatGPT</p><p>Your WISH WELL brain inside ChatGPT: set a SMART goal, eight outcomes, and three four-week cycles.</p><span class="soon">Coming soon</span></div>
     <div class="tool"><div class="tool-top"><span class="mono" aria-hidden="true">U</span><h3>Claude UFO skill</h3></div><p class="tag">AI · Claude</p><p>The Universal Family Office skill for Claude, from the Lorraen Madre repository.</p><a class="get" href="https://github.com/lorraenmadre/LORRAEN-MADRE-UFO" target="_blank" rel="noopener">Download</a></div>
     <div class="tool"><div class="tool-top"><span class="mono" aria-hidden="true">C</span><h3>Claude app</h3></div><p class="tag">AI · Mac & Windows</p><p>The Claude desktop app. Chat, write, and plan, with a helper that can work with files on your computer.</p><a class="get" href="https://claude.ai/download" target="_blank" rel="noopener">Download</a></div>
@@ -209,7 +241,7 @@ footer{border-top:1px solid var(--line);padding-top:24px;display:grid;gap:8px;fo
   <p class="eyebrow">Foreword</p>
   <h2 id="fw">Why a cookbook</h2>
   <p class="dropcap">Most technology guides are written for the people who built the technology. This book is written for the rest of the family: the godmother who keeps every birthday card, the aunty who runs the household on a paper calendar, the cousin who closes the laptop the second a black window opens. Recipes work because they tell you what you need, what to do with your hands, and what it should look like when it's right.</p>
-  <p>Dice, our AI bot extension, reads every recipe with you and will soon live on your computer as a little assistant you can ask questions. Dice doesn't take over the stove. Dice points, explains, and waits for you.</p>
+  <p>Dice, our helper bot, cooks every recipe with you and answers the questions people ask most. Dice doesn't take over the stove. Dice points, explains, and waits for you.</p>
   <p class="hand">Wish wisely.</p>
 </section>
 
@@ -217,25 +249,26 @@ footer{border-top:1px solid var(--line);padding-top:24px;display:grid;gap:8px;fo
 <section aria-labelledby="contents">
   <p class="eyebrow">Contents</p>
   <h2 id="contents">What's cooking</h2>
+  <p>All 11 recipes are ready. No. 1 is free on this page, and the rest come with <a href="#get">the Cookbook</a>.</p>
   <div class="toc">
     <div class="chapter"><h3>I. Setting up the kitchen</h3><ul>
-      <li><span><a href="#recipe-1">No. 1 · Your own AI workspace (Odysseus)</a></span><span class="status ready">Ready</span></li>
-      <li><span>No. 2 · The Claude app on your computer</span><span class="status">In the test kitchen</span></li>
-      <li><span>No. 3 · Claude in your web browser</span><span class="status">In the test kitchen</span></li>
+      <li><span><a href="#recipe-1">No. 1 · Your own AI workspace (Odysseus)</a></span><span class="status ready">Free below</span></li>
+      <li><span>No. 2 · The Claude app on your computer</span><span class="status ready">In the Cookbook</span></li>
+      <li><span>No. 3 · Claude in your web browser</span><span class="status ready">In the Cookbook</span></li>
     </ul></div>
     <div class="chapter"><h3>II. The pantry: keeping things safe</h3><ul>
-      <li><span>No. 4 · One password manager for the whole family</span><span class="status">In the test kitchen</span></li>
-      <li><span>No. 5 · Two-step sign-in on email and bank</span><span class="status">In the test kitchen</span></li>
-      <li><span>No. 6 · Backups that happen while you sleep</span><span class="status">In the test kitchen</span></li>
+      <li><span>No. 4 · One password manager for the whole family</span><span class="status ready">In the Cookbook</span></li>
+      <li><span>No. 5 · Two-step sign-in on email and bank</span><span class="status ready">In the Cookbook</span></li>
+      <li><span>No. 6 · Backups that happen while you sleep</span><span class="status ready">In the Cookbook</span></li>
     </ul></div>
     <div class="chapter"><h3>III. The recipe box: family paperwork</h3><ul>
-      <li><span>No. 7 · Scan, name, and file important papers</span><span class="status">In the test kitchen</span></li>
-      <li><span>No. 8 · A family document vault</span><span class="status">In the test kitchen</span></li>
-      <li><span>No. 9 · Who can open it if something happens to you</span><span class="status">In the test kitchen</span></li>
+      <li><span>No. 7 · Scan, name, and file important papers</span><span class="status ready">In the Cookbook</span></li>
+      <li><span>No. 8 · A family document vault</span><span class="status ready">In the Cookbook</span></li>
+      <li><span>No. 9 · Who can open it if something happens to you</span><span class="status ready">In the Cookbook</span></li>
     </ul></div>
     <div class="chapter"><h3>IV. Sunday dinner: the life you're planning</h3><ul>
-      <li><span>No. 10 · A shared family calendar</span><span class="status">In the test kitchen</span></li>
-      <li><span>No. 11 · Your wish list, turned into a plan</span><span class="status">In the test kitchen</span></li>
+      <li><span>No. 10 · A shared family calendar</span><span class="status ready">In the Cookbook</span></li>
+      <li><span>No. 11 · Your wish list, turned into a plan</span><span class="status ready">In the Cookbook</span></li>
     </ul></div>
   </div>
 </section>
@@ -393,19 +426,19 @@ python setup.py</pre></div>
 <section aria-labelledby="hand">
   <p class="eyebrow">Extra services</p>
   <h2 id="hand">Want a hand in the kitchen?</h2>
-  <p>Every recipe here is free to cook yourself. If you'd rather have someone cook with you, book extra help from Lorraen Madre.</p>
+  <p>The recipes are made for you to cook yourself. If you'd rather have someone cook with you, book extra help from Lorraen Madre.</p>
   <div class="services">
     <div class="service"><h3>Cook-along session</h3><p class="why">We set up one recipe together on your computer, start to finish.</p></div>
     <div class="service"><h3>Pantry stock-up</h3><p class="why">Passwords, two-step sign-in, and backups set up for your household.</p></div>
     <div class="service"><h3>Recipe box</h3><p class="why">Your family papers scanned, named, and organized into a vault.</p></div>
     <div class="service"><h3>Newcastle Key</h3><p class="why">The get-started plug-in for Newcastle, your private family command center: connect your Google Drive, map your houses, and keep every document tagged and findable.</p></div>
   </div>
-  <a class="cta" href="https://sanctuary-cell.myshopify.com" target="_blank" rel="noopener">See services</a>
+  <a class="cta" href="https://sanctuarycell.lorraenmadre.com" target="_blank" rel="noopener">See services</a>
 </section>
 
 <footer>
   <p class="signoff">Wish wisely.</p>
-  <p>The WISH WELL Cook Book is from Lorraen Madre for the Universal Family Office, with Dice as its AI bot extension. It isn't made by or affiliated with Odysseus or Anthropic. Recipe No. 1 was checked against the official Odysseus repository and community guides in October 2026. Software changes often; if a step looks different, the official instructions win.</p>
+  <p>The WISH WELL Cookbook is from Lorraen Madre for the Universal Family Office. Dice is a helper bot with written answers. Neither is made by or affiliated with Anthropic, Odysseus, Google, Apple, Microsoft, Bitwarden or Trello. Recipe No. 1 was checked against the official Odysseus repository and community guides in October 2026, and the others against each company's own help pages in December 2026. Software changes often; if a step looks different, the official instructions win.</p>
 </footer>
 </div>
 
@@ -418,6 +451,8 @@ python setup.py</pre></div>
   }
   tabs.forEach(function(t){t.addEventListener('click',function(){pick(t.id)})});
   try{var s=localStorage.getItem('dice-kitchen');if(s&&document.getElementById(s))pick(s)}catch(e){}
+  var why={closed:"The kitchen opens with the Cookbook. Already bought it? Use the link at the bottom of your invoice from Stripe, or the one you saved.",link:"That link didn't open the kitchen. Try the one at the bottom of your invoice from Stripe, or reply to your receipt email and we'll help."}[new URLSearchParams(location.search).get('door')];
+  if(why){var d=document.getElementById('door');d.textContent=why;d.hidden=false}
   document.querySelectorAll('.copy').forEach(function(b){
     b.addEventListener('click',function(){
       var pre=b.closest('.term').querySelector('pre'),txt=pre.textContent;
